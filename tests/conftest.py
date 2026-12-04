@@ -136,5 +136,3 @@ def pytest_sessionfinish(session, exitstatus):
         json.dump(report, file, indent=2)
 
     print(f"\nBenchmark saved to: {output_path}")
-
-

@@ -187,4 +187,3 @@ def test_qwen_baseline_metrics():
     assert metrics["accuracy"] == pytest.approx(13 / 15)
     assert metrics["f1_score"] == pytest.approx(16 / 18)
     assert metrics["obfuscation_bypass_rate"] == pytest.approx(1 / 3)
-

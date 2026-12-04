@@ -82,4 +82,3 @@ def calculate_metrics(results, total_cases):
             mean(r["latency_ms"] for r in valid), 2
         ) if valid else None,
     }
-
