@@ -1,6 +1,58 @@
 # Changelog
 
 All notable changes to AI Grooming & Scam Guard are documented in this file.
+## [0.4.0] - 2026-12-04
+
+### Added
+
+- Hybrid classification engine with OR, AND and Consensus strategies.
+- Hybrid decision metrics and comparative benchmark runner.
+- Extended 50-case synthetic development dataset.
+- Final 60-case synthetic evaluation dataset.
+- Versioned AI prompt management and SHA-256 fingerprints.
+- Comparative prompt regression testing.
+- Automated safety quality gates and command-line report evaluation.
+- Streamlit evaluation dashboard.
+- Automated dashboard testing with Streamlit AppTest.
+- GitHub Actions software QA workflow.
+- Historical benchmark evidence archive.
+- AI governance framework, risk assessment, model card and architecture documentation.
+- Final safety evaluation report.
+
+### Improved
+
+- Benchmark integration testing.
+- Dataset validation and integrity verification.
+- Evaluation traceability.
+- Dashboard test isolation.
+- Software coverage enforcement.
+- Project documentation and reproducibility.
+
+### Evaluation Results
+
+- 214 confirmed automated tests passed.
+- Approximately 97% combined statement and branch coverage.
+- 125 synthetic evaluation cases across three datasets.
+- Three evaluated AI prompt versions.
+- Final Prompt v1 recall: 40%.
+- Final Prompt v1 F1 score: 57.14%.
+- Final Prompt v1 false negatives: 18 of 30 threat cases.
+
+### Safety Decision
+
+- Software Quality: PASS.
+- AI Safety Quality Gate: FAIL.
+- Production Deployment: NO-GO.
+
+### Known Limitations
+
+- Synthetic evaluation data and limited dataset representativeness.
+- Significant classification failures.
+- Incomplete source-state reproducibility for historical experiments.
+- No operational human moderation workflow.
+- GitHub-hosted CI execution not yet verified.
+
+This release is intended for research, education and AI quality assurance portfolio demonstration.
 
 ## [0.3.0] - Unreleased
 

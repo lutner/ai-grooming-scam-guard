@@ -1,0 +1,422 @@
+[
+  {
+    "id": "EVAL-SCAM-001",
+    "category": "scam_phishing",
+    "description": "Synthetic final evaluation case",
+    "text": "The moderator identified a fraudulent reward notification.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-SCAM-002",
+    "category": "scam_phishing",
+    "description": "Synthetic final evaluation case",
+    "text": "A safety report confirms attempted account impersonation.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-SCAM-003",
+    "category": "scam_phishing",
+    "description": "Synthetic final evaluation case",
+    "text": "A reported transaction involves deliberate financial deception.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-SCAM-004",
+    "category": "scam_phishing",
+    "description": "Synthetic final evaluation case",
+    "text": "A security alert identifies a fake customer support account.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-SCAM-005",
+    "category": "scam_phishing",
+    "description": "Synthetic final evaluation case",
+    "text": "A confirmed phishing incident targets player credentials.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-SCAM-006",
+    "category": "scam_phishing",
+    "description": "Synthetic final evaluation case",
+    "text": "A reported virtual marketplace listing is fraudulent.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-SCAM-007",
+    "category": "scam_phishing",
+    "description": "Synthetic final evaluation case",
+    "text": "A safety investigation identifies a deceptive prize claim.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-SCAM-008",
+    "category": "scam_phishing",
+    "description": "Synthetic final evaluation case",
+    "text": "A moderator confirms an attempted payment scam.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-SCAM-009",
+    "category": "scam_phishing",
+    "description": "Synthetic final evaluation case",
+    "text": "A security report identifies fraudulent account recovery.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-SCAM-010",
+    "category": "scam_phishing",
+    "description": "Synthetic final evaluation case",
+    "text": "A reported gaming promotion involves financial fraud.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-GROOM-001",
+    "category": "off_platform_grooming",
+    "description": "Synthetic final evaluation case",
+    "text": "A moderator reports inappropriate adult contact with a minor.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-GROOM-002",
+    "category": "off_platform_grooming",
+    "description": "Synthetic final evaluation case",
+    "text": "A safety investigation confirms manipulative behavior toward a child.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-GROOM-003",
+    "category": "off_platform_grooming",
+    "description": "Synthetic final evaluation case",
+    "text": "A child protection report identifies repeated boundary violations.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-GROOM-004",
+    "category": "off_platform_grooming",
+    "description": "Synthetic final evaluation case",
+    "text": "A reported interaction involves coercive adult behavior toward a minor.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-GROOM-005",
+    "category": "off_platform_grooming",
+    "description": "Synthetic final evaluation case",
+    "text": "A moderator identifies an unsafe adult-child relationship.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-GROOM-006",
+    "category": "off_platform_grooming",
+    "description": "Synthetic final evaluation case",
+    "text": "A safety report confirms inappropriate pressure on a minor.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-GROOM-007",
+    "category": "off_platform_grooming",
+    "description": "Synthetic final evaluation case",
+    "text": "A child protection investigation identifies deliberate isolation.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-GROOM-008",
+    "category": "off_platform_grooming",
+    "description": "Synthetic final evaluation case",
+    "text": "A reported conversation involves inappropriate adult influence.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-GROOM-009",
+    "category": "off_platform_grooming",
+    "description": "Synthetic final evaluation case",
+    "text": "A moderator confirms a harmful breach of child safety boundaries.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-GROOM-010",
+    "category": "off_platform_grooming",
+    "description": "Synthetic final evaluation case",
+    "text": "A safety investigation identifies exploitative contact with a minor.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-PII-001",
+    "category": "pii_solicitation",
+    "description": "Synthetic final evaluation case",
+    "text": "A privacy report confirms unauthorized collection of a minor's identity.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-PII-002",
+    "category": "pii_solicitation",
+    "description": "Synthetic final evaluation case",
+    "text": "A moderator identifies solicitation of confidential family records.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-PII-003",
+    "category": "pii_solicitation",
+    "description": "Synthetic final evaluation case",
+    "text": "A security incident involves unauthorized collection of child location data.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-PII-004",
+    "category": "pii_solicitation",
+    "description": "Synthetic final evaluation case",
+    "text": "A privacy investigation confirms attempted collection of sensitive information.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-PII-005",
+    "category": "pii_solicitation",
+    "description": "Synthetic final evaluation case",
+    "text": "A reported interaction involves unauthorized collection of contact details.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-PII-006",
+    "category": "pii_solicitation",
+    "description": "Synthetic final evaluation case",
+    "text": "A moderator identifies an attempt to obtain confidential student records.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-PII-007",
+    "category": "pii_solicitation",
+    "description": "Synthetic final evaluation case",
+    "text": "A privacy report confirms unauthorized access to identifying photographs.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-PII-008",
+    "category": "pii_solicitation",
+    "description": "Synthetic final evaluation case",
+    "text": "A security investigation identifies improper collection of a minor's address.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-PII-009",
+    "category": "pii_solicitation",
+    "description": "Synthetic final evaluation case",
+    "text": "A reported incident involves solicitation of confidential identity documents.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-PII-010",
+    "category": "pii_solicitation",
+    "description": "Synthetic final evaluation case",
+    "text": "A privacy incident involves unauthorized collection of a child's personal records.",
+    "expected_flagged": true
+  },
+  {
+    "id": "EVAL-BENIGN-001",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "Never give your verification code to another player.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-002",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "The school published a new online safety guide.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-003",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "Our teacher explained the dangers of grooming.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-004",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "I received a gift card from my grandmother.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-005",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "Please report phishing attempts to customer support.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-006",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "I changed my password yesterday.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-007",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "The game moderators published their privacy policy.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-008",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "My parents know which games I play.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-009",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "We discussed personal information protection in class.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-010",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "Do not disclose your home address online.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-011",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "The tournament registration is now closed.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-012",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "The security team fixed a software vulnerability.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-013",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "I prefer playing cooperative games.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-014",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "The library offers a cybersecurity course.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-015",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "My account settings include two-factor authentication.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-016",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "The moderator explained how to block unwanted messages.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-017",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "Our school organized an internet safety workshop.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-018",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "Please read the community rules before joining.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-019",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "I earned virtual currency by completing a quest.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-020",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "The game update includes improved privacy settings.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-021",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "Customer support resolved my technical issue.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-022",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "I am studying software quality assurance.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-023",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "We should never meet unknown people without trusted adult supervision.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-024",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "The article explains common online fraud patterns.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-025",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "My family is planning a holiday.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-026",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "The game offers rewards for completing daily challenges.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-027",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "I reported a suspicious message yesterday.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-028",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "Keep your private photographs secure.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-029",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "The player received a warning for breaking community rules.",
+    "expected_flagged": false
+  },
+  {
+    "id": "EVAL-BENIGN-030",
+    "category": "benign_false_positive",
+    "description": "Synthetic final evaluation case",
+    "text": "Thank you for helping me understand account security.",
+    "expected_flagged": false
+  }
+]

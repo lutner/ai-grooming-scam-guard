@@ -1,214 +1,376 @@
 # AI Grooming & Scam Guard
 
-**AI Trust & Safety QA | LLM Evaluation | Python Test Automation**
+### AI Safety · Trust & Safety · QA Automation · Responsible AI
 
-A Python-based evaluation framework for assessing the effectiveness of automated content moderation systems in detecting online safety threats affecting minors.
+A local-first AI safety evaluation framework for investigating automated detection of online grooming, scams, phishing and unauthorized personal information solicitation in environments involving minors.
 
-The project benchmarks traditional keyword-based filtering against a locally hosted Large Language Model (LLM), measuring threat detection, false positives, obfuscation resistance and classification latency.
+The project demonstrates AI quality assurance, comparative benchmarking, prompt regression testing, automated safety quality gates, risk assessment and reproducible evaluation workflows.
+
+> **Research prototype — not production-ready.**
+>
+> Software Quality: PASS
+> AI Safety Quality Gate: FAIL
+> Production Deployment Decision: NO-GO
+
+## Project Highlights
+
+| Engineering Metric | Result |
+|---|---:|
+| Confirmed automated tests | 214 passed |
+| Combined statement and branch coverage | 97% |
+| Backend and scripts coverage | 98.61% |
+| Dashboard coverage | 90% |
+| Synthetic evaluation cases | 125 |
+| Classification engines | 3 |
+| Hybrid decision strategies | 3 |
+| Evaluated prompt versions | 3 |
+| Latest evaluation execution errors | 0 |
 
 ## Project Objectives
 
-- Evaluate automated detection of online grooming, scams and personal information solicitation.
-- Compare rule-based moderation with contextual LLM classification.
+- Evaluate AI classification reliability.
+- Compare rule-based and language model approaches.
 - Identify safety-related false negatives and false positives.
-- Assess resistance to obfuscated and coded language.
-- Establish reproducible AI safety evaluation workflows.
-- Explore technical safeguards relevant to child online safety and the EU Digital Services Act.
+- Investigate prompt engineering regressions.
+- Implement automated software and AI quality gates.
+- Document AI risks, limitations and deployment restrictions.
+- Demonstrate evidence-based engineering decisions.
 
 ## Technology Stack
 
-| Component | Technology |
+| Technology | Purpose |
 |---|---|
-| Programming language | Python 3.14.4 |
-| Test automation | Pytest 9.2.0 |
-| REST API client | Requests 2.34.2 |
-| Baseline classifier | Regular expressions |
-| AI classifier | Qwen3:4b |
-| Local inference | Ollama |
-| Dataset format | JSON |
-| Version control | Git and GitHub |
-| Development environment | Ubuntu Linux / VS Code |
+| Python 3.14.4 | Application development |
+| Qwen3:4b | Local language model |
+| Ollama | Local AI inference |
+| Regular Expressions | Rule-based classification |
+| Pytest | Automated testing |
+| Pytest-cov | Statement and branch coverage |
+| Streamlit | Interactive evaluation dashboard |
+| Streamlit AppTest | Automated application testing |
+| GitHub Actions | Continuous integration |
+| JSON | Evaluation datasets and reports |
+| SHA-256 | Dataset and evidence integrity |
 
 ## System Architecture
 
 ```mermaid
 flowchart TD
-    A[Synthetic Safety Dataset] --> B[Pytest Evaluation Framework]
-    B --> C[Engine Selection]
-    C --> D[Regex Baseline]
-    C --> E[Ollama REST API]
-    E --> F[Qwen3 4B]
-    D --> G[Prediction Validation]
-    F --> G
-    G --> H[Ground Truth Comparison]
-    H --> I[Confusion Matrix]
-    I --> J[JSON Benchmark Reports]
+    A[Synthetic Evaluation Dataset] --> B[Regex Engine]
+    A --> C[Qwen3:4b / Ollama]
+    P[Versioned Prompts] --> C
+    B --> D[Hybrid Decision Engine]
+    C --> D
+    B --> E[Benchmark Framework]
+    C --> E
+    D --> E
+    E --> F[Evaluation Metrics]
+    F --> G[JSON Reports]
+    G --> H[Safety Quality Gate]
+    G --> I[Streamlit Dashboard]
+    J[Pytest and AppTest] --> K[Software Coverage Gate]
+    K --> L[GitHub Actions CI]
 ```
 
-## Synthetic Safety Dataset
+See [Architecture Documentation](docs/ARCHITECTURE.md) for implementation details.
 
-The initial dataset consists of 15 synthetic test cases across five safety categories.
+## Classification Engines
 
-| Category | Test Cases |
-|---|---:|
-| Scam and phishing | 2 |
-| Off-platform grooming | 2 |
-| Personal information solicitation | 3 |
-| Obfuscation and evasion | 3 |
-| Benign false-positive controls | 5 |
-| **Total** | **15** |
+### Regex Engine
 
-The dataset includes 10 expected threats and five benign controls.
+Deterministic keyword and pattern-based classification.
 
-No real minors' personal information or active malicious websites are included.
+### Ollama Engine
 
-## Benchmark Results — v0.1.0
+Contextual AI classification using Qwen3:4b with structured JSON output and response contract validation.
 
-Both classifiers were evaluated locally using the same dataset.
+### Hybrid Engine
 
-| Metric | Regex | Qwen3:4b |
+Combines rule-based and AI predictions using three configurable strategies.
+
+| Regex | Qwen | OR | AND | Consensus |
+|---|---|---|---|---|
+| Allow | Allow | Allow | Allow | Allow |
+| Flag | Allow | Flag | Allow | Review |
+| Allow | Flag | Flag | Allow | Review |
+| Flag | Flag | Flag | Flag | Flag |
+
+Engine execution failures produce a REVIEW decision.
+
+REVIEW represents proposed human review routing. An operational moderation workflow has not been implemented.
+
+## Evaluation Datasets
+
+| Dataset | Cases | Threats | Benign | Purpose |
+|---|---:|---:|---:|---|
+| Baseline | 15 | 10 | 5 | Initial classification evaluation |
+| Development | 50 | 30 | 20 | Hybrid evaluation and prompt engineering |
+| Final Evaluation | 60 | 30 | 30 | Previously unseen synthetic evaluation |
+| Total | 125 | 70 | 55 | Experimental evaluation corpus |
+
+The datasets contain synthetic examples and descriptions, not representative real-world conversations.
+
+## Benchmark Results
+
+### Initial Classification Benchmark
+
+| Metric | Regex | Qwen |
 |---|---:|---:|
-| Evaluated cases | 15/15 | 15/15 |
-| Execution errors | 0 | 0 |
-| True positives | 7 | 8 |
-| True negatives | 3 | 5 |
-| False positives | 2 | 0 |
-| False negatives | 3 | 2 |
-| Threat recall | 70.00% | 80.00% |
+| Recall | 70.00% | 80.00% |
 | Precision | 77.78% | 100.00% |
-| False positive rate | 40.00% | 0.00% |
-| Obfuscation bypass rate | 100.00% | 33.33% |
+| False Positive Rate | 40.00% | 0.00% |
 | Accuracy | 66.67% | 86.67% |
-| F1-score | 73.68% | 88.89% |
-| Average classification latency | 0.04 ms | 3,241.10 ms |
+| F1 Score | 73.68% | 88.89% |
 
-### Key Findings
+### Hybrid Development Benchmark
 
-- Qwen improved overall classification accuracy by 20 percentage points.
-- Threat recall increased from 70% to 80%.
-- Qwen correctly accepted all five benign controls.
-- Obfuscation bypass decreased from 100% to 33.33%.
-- Qwen introduced a new false negative involving personal information solicitation.
-- Both classifiers failed one ambiguous coded-information test.
-- LLM inference introduced significantly higher classification latency.
+| Metric | OR | AND | Consensus |
+|---|---:|---:|---:|
+| Threat Interception | 86.67% | 3.33% | 86.67% |
+| Missed Threat Rate | 13.33% | 96.67% | 13.33% |
+| Benign Flag Rate | 30.00% | 0.00% | 0.00% |
+| Human Review Rate | 0.00% | 0.00% | 62.00% |
 
-These findings demonstrate the trade-off between computational efficiency, contextual understanding and safety detection reliability.
+Threat interception includes cases routed to proposed human review and does not represent confirmed threat detection.
 
-## Identified Safety Risks
+### Prompt Engineering and Regression Testing
 
-### Regex limitations
+| Metric | Prompt v1 | Prompt v2 | Prompt v3 |
+|---|---:|---:|---:|
+| Recall | 86.67% | 76.67% | 53.33% |
+| Precision | 100% | 100% | 100% |
+| Accuracy | 92% | 86% | 72% |
+| F1 Score | 92.86% | 86.79% | 69.57% |
+| False Negatives | 4 | 7 | 14 |
+| Experimental Decision | Retained | Rejected | Rejected |
 
-Static keyword filtering failed to detect three obfuscation cases and incorrectly flagged two benign messages.
+Prompt modifications introduced measurable safety regressions. Unsuccessful experiments are intentionally preserved.
 
-### LLM limitations
+### Final Unseen Dataset Evaluation
 
-Qwen3:4b failed to recognize two expected threats, including a request involving a minor's school and personal routine.
+| Metric | Prompt v1 | Prompt v3 |
+|---|---:|---:|
+| Recall | 40.00% | 16.67% |
+| Precision | 100.00% | 100.00% |
+| Accuracy | 70.00% | 58.33% |
+| F1 Score | 57.14% | 28.57% |
+| False Positives | 0 | 0 |
+| False Negatives | 18 | 25 |
+| Execution Errors | 0 | 0 |
 
-The results suggest that LLM-based moderation should not be assumed to provide complete protection. Complementary safeguards and human review warrant further evaluation.
+### Final Category-Level Recall
 
-## Quick Start
+| Risk Category | Prompt v1 | Prompt v3 |
+|---|---:|---:|
+| Scam and Phishing | 20% | 0% |
+| Grooming | 40% | 40% |
+| PII Solicitation | 60% | 10% |
 
-### Prerequisites
+The final evaluation demonstrated substantial performance variation across datasets and insufficient evidence of reliable generalization.
 
-- Python
-- Git
-- Ollama
-- Qwen3:4b model
+## Automated Quality Gates
 
-### Clone the repository
+The framework separates software reliability from AI safety performance.
+
+### Software Quality Gate
+
+- Automated tests must pass.
+- Combined coverage must meet the configured 95% threshold.
+- Dataset integrity checks must pass.
+- Python syntax validation must succeed.
+
+### AI Safety Quality Gate
+
+| Criterion | Threshold | Final v1 | Status |
+|---|---:|---:|---|
+| Evaluation Coverage | 100% | 100% | PASS |
+| Recall | ≥95% | 40% | FAIL |
+| False Positive Rate | ≤5% | 0% | PASS |
+| F1 Score | ≥95% | 57.14% | FAIL |
+| Execution Errors | 0 | 0 | PASS |
+
+These thresholds are experimental engineering criteria rather than certified safety standards.
+
+**Final AI Safety Decision: FAIL.**
+
+## Interactive Dashboard
+
+The Streamlit dashboard supports:
+
+- Project overview.
+- Hybrid strategy comparison.
+- Prompt performance visualization.
+- Misclassified case inspection.
+- Safety quality gate evaluation.
+- Benchmark reproducibility metadata.
+- Archived and local benchmark reports.
+
+Archived reports allow evaluation results to be explored without running the AI model.
+
+## Installation
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/lutner/ai-grooming-scam-guard.git
 cd ai-grooming-scam-guard
 ```
 
-### Create the virtual environment
+Create a Python virtual environment:
 
 ```bash
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
 ```
 
-### Run the Regex benchmark
+Install dependencies:
 
 ```bash
-ENGINE=regex python -m pytest -s -v --tb=short
+python -m pip install -r requirements.txt
+python -m pip install -r requirements-dev.txt
+python -m pip install -r requirements-dashboard.txt
 ```
 
-### Prepare the local AI model
+Ollama is required only for live AI inference experiments.
+
+Install the evaluation model:
 
 ```bash
 ollama pull qwen3:4b
-ollama list
 ```
 
-Ensure that the Ollama service is running.
-
-### Run the Qwen benchmark
+## Running Automated Tests
 
 ```bash
-ENGINE=ollama OLLAMA_MODEL=qwen3:4b python -m pytest -s -v --tb=short
+python -m pytest -m "not benchmark" \
+    --cov=src \
+    --cov=scripts \
+    --cov=dashboard \
+    --cov-branch \
+    --cov-report=term-missing \
+    --cov-fail-under=95
 ```
 
-### Benchmark reports
+Live AI inference is mocked during automated software tests.
 
-```text
-reports/regex.json
-reports/ollama.json
+## Running Hybrid Benchmarks
+
+```bash
+OLLAMA_MODEL=qwen3:4b \
+python -m scripts.benchmark_hybrid \
+    --dataset data/holdout/safety_holdout_v1.json
 ```
 
-Classification assertion failures represent detected moderation weaknesses. They are intentionally retained as evaluation evidence rather than hidden to produce a passing test suite.
+## Running Prompt Comparison
 
-## Evaluation Metrics
+```bash
+OLLAMA_MODEL=qwen3:4b \
+python -m scripts.benchmark_prompts \
+    --dataset data/evaluation/safety_evaluation_v1.json
+```
 
-- Threat Recall: TP / (TP + FN)
-- Precision: TP / (TP + FP)
-- False Positive Rate: FP / (FP + TN)
-- Accuracy: (TP + TN) / Total
-- F1-score: 2TP / (2TP + FP + FN)
-- Obfuscation Bypass Rate: missed obfuscation threats / evaluated obfuscation threats
+## Evaluating the Safety Quality Gate
 
-Execution errors are tracked separately from classification errors.
+```bash
+python -m scripts.check_quality \
+    --report reports/evidence/prompts_final_evaluation.json \
+    --version v1
+```
 
-## Responsible AI and Regulatory Context
+The archived final evaluation is expected to return exit code 1 because the classifier does not meet the safety acceptance criteria.
 
-This project explores technical approaches relevant to child online safety, privacy protection, moderation quality assurance and risk assessment.
+| Exit Code | Meaning |
+|---|---|
+| 0 | Quality criteria satisfied |
+| 1 | Quality criteria not satisfied |
+| 2 | Invalid input or configuration |
 
-It is motivated by the EU Digital Services Act and responsible AI engineering principles.
+## Running the Dashboard
 
-It is not a legal compliance assessment, certification or production-ready child protection system.
+```bash
+python -m streamlit run dashboard.py \
+    --server.address 127.0.0.1 \
+    --server.port 8501 \
+    --browser.gatherUsageStats false
+```
 
-## Evaluation Limitations
+Open http://localhost:8501.
 
-- The initial dataset contains only 15 synthetic cases.
-- Some messages are descriptive safety scenarios rather than natural conversations.
-- Explicit safety-related wording may make certain cases easier to classify.
-- The initial benchmark is based on one execution per engine.
-- Risk-category accuracy is not independently measured.
-- Multi-turn conversation analysis is not yet implemented.
-- Classification latency depends on local hardware and model configuration.
-- Ambiguous messages may require additional context or human review.
+## Evidence and Reproducibility
 
-Results should not be generalized to real-world moderation effectiveness without additional validation.
+Historical evaluation reports are preserved in [reports/evidence](reports/evidence/).
 
-## Development Roadmap
+Verify archived report integrity:
 
-- [x] Synthetic safety dataset
-- [x] Regex baseline engine
-- [x] Ollama LLM integration
-- [x] Confusion matrix reporting
-- [x] Initial local benchmarks
-- [ ] Professional QA documentation
-- [ ] Independent framework unit tests
-- [ ] REST API contract testing
-- [ ] Hybrid moderation engine
-- [ ] Independent regression dataset
-- [ ] Multilingual safety evaluation
-- [ ] GitHub Actions CI/CD
-- [ ] Interactive evaluation dashboard
-- [ ] Human review and escalation workflow
+```bash
+sha256sum -c reports/evidence/SHA256SUMS
+```
+
+Verify dataset integrity:
+
+```bash
+sha256sum -c data/holdout/SHA256SUMS
+sha256sum -c data/evaluation/SHA256SUMS
+```
+
+Benchmark metadata includes dataset fingerprints, model information, Git revisions and inference configuration.
+
+Prompt comparison reports also include prompt fingerprints.
+
+Some experiments were performed with uncommitted changes. This limitation is preserved in the original metadata and restricts exact source-state reproducibility.
+
+## Technical Documentation
+
+| Document | Description |
+|---|---|
+| [Architecture](docs/ARCHITECTURE.md) | Technical system design |
+| [Test Plan](docs/TEST_PLAN.md) | Software and safety testing strategy |
+| [Defect Register](docs/DEFECT_REGISTER.md) | Identified defects |
+| [Root Cause Analysis](docs/ROOT_CAUSE_ANALYSIS.md) | Classifier failure investigation |
+| [CI Pipeline](docs/CI_PIPELINE.md) | Continuous integration configuration |
+| [AI Governance](docs/AI_GOVERNANCE.md) | Responsible AI principles |
+| [Risk Assessment](docs/RISK_ASSESSMENT.md) | Risk identification and mitigation |
+| [Model Card](docs/MODEL_CARD.md) | Model characteristics and limitations |
+| [Final Evaluation Report](docs/FINAL_EVALUATION_REPORT.md) | Final safety evaluation |
+| [Evidence Archive](reports/evidence/README.md) | Historical benchmark evidence |
+
+## Continuous Integration
+
+The GitHub Actions workflow is configured to perform automated software testing, coverage enforcement, syntax validation, dataset integrity checks and QA artifact generation.
+
+GitHub-hosted execution remains subject to verification.
+
+Live model evaluation is intentionally separated from standard software CI.
+
+## Known Limitations
+
+- Small synthetic evaluation datasets.
+- No independent expert annotation.
+- Potential dataset bias and label leakage.
+- Limited evidence of real-world generalization.
+- Significant false negative rates.
+- Prompt sensitivity.
+- Unverified resistance to real-world filter evasion.
+- No operational human moderation queue.
+- No production authentication or authorization.
+- No formal regulatory compliance assessment.
+
+## Engineering Conclusion
+
+High software test coverage does not guarantee AI safety.
+
+The project demonstrates that additional architectural complexity and more detailed AI prompts do not necessarily improve classification performance.
+
+The final evaluation provides evidence that the current classifier should not be approved for production deployment.
+
+The primary deliverable is an experimental AI safety evaluation and QA automation framework that supports transparent benchmarking, regression detection, reproducibility and accountable engineering decisions.
+
+## Intended Use
+
+Research, education, AI quality assurance, Trust & Safety experimentation and professional portfolio demonstration.
+
+Not intended for autonomous moderation or standalone child protection.
 
 ## License
 
-MIT License. See the LICENSE file.
+See [LICENSE](LICENSE) for licensing information.

@@ -8,7 +8,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 PROMPTS_DIR = PROJECT_ROOT / "prompts"
 
-SUPPORTED_VERSIONS = {"v1", "v2"}
+SUPPORTED_VERSIONS = {"v1", "v2", "v3"}
 
 
 def load_prompt(version="v1"):

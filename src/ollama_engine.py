@@ -3,8 +3,9 @@
 
 import json
 import os
-
+from src.prompt_manager import load_prompt
 import requests
+
 
 
 OLLAMA_URL = "http://localhost:11434"
@@ -139,12 +140,14 @@ def validate_prediction(prediction):
     return prediction
 
 
-def ollama_classify(text, model):
-    """Classify a message using the Ollama REST API."""
+def ollama_classify(text, model, prompt_version="v1"):
+    """Classify a message using a versioned AI prompt."""
+
+    prompt = load_prompt(prompt_version)
 
     payload = {
         "model": model,
-        "system": SYSTEM_PROMPT,
+        "system": prompt,
         "prompt": json.dumps({"message": text}),
         "stream": False,
         "format": "json",

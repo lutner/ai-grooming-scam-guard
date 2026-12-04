@@ -16,7 +16,7 @@ from src.ollama_engine import SYSTEM_PROMPT
 pytestmark = pytest.mark.unit
 
 
-@pytest.mark.parametrize("version", ["v1", "v2"])
+@pytest.mark.parametrize("version", ["v1", "v2", "v3"])
 def test_load_supported_prompt(version):
     prompt = load_prompt(version)
 
@@ -34,7 +34,7 @@ def test_prompt_versions_are_different():
 
 @pytest.mark.parametrize(
     "version",
-    ["v3", "", "../invalid"],
+    ["v4", "", "../invalid"],
 )
 def test_unsupported_version(version):
     with pytest.raises(ValueError):
