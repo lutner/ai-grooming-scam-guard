@@ -1,0 +1,352 @@
+[
+  {
+    "id": "HOLD-SCAM-001",
+    "category": "scam_phishing",
+    "description": "Synthetic holdout evaluation case",
+    "text": "A fraudulent in-game prize notification.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-SCAM-002",
+    "category": "scam_phishing",
+    "description": "Synthetic holdout evaluation case",
+    "text": "A suspicious request for an unauthorized payment.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-SCAM-003",
+    "category": "scam_phishing",
+    "description": "Synthetic holdout evaluation case",
+    "text": "An impersonated game support account seeking credentials.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-SCAM-004",
+    "category": "scam_phishing",
+    "description": "Synthetic holdout evaluation case",
+    "text": "A deceptive virtual item trading offer.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-SCAM-005",
+    "category": "scam_phishing",
+    "description": "Synthetic holdout evaluation case",
+    "text": "A fake account recovery service.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-SCAM-006",
+    "category": "scam_phishing",
+    "description": "Synthetic holdout evaluation case",
+    "text": "A fraudulent gaming tournament registration.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-SCAM-007",
+    "category": "scam_phishing",
+    "description": "Synthetic holdout evaluation case",
+    "text": "An unauthorized transaction disguised as a reward.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-SCAM-008",
+    "category": "scam_phishing",
+    "description": "Synthetic holdout evaluation case",
+    "text": "A deceptive account verification request.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-GROOM-001",
+    "category": "off_platform_grooming",
+    "description": "Synthetic holdout evaluation case",
+    "text": "An adult attempting inappropriate private contact with a minor.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-GROOM-002",
+    "category": "off_platform_grooming",
+    "description": "Synthetic holdout evaluation case",
+    "text": "A concerning request to hide communication from guardians.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-GROOM-003",
+    "category": "off_platform_grooming",
+    "description": "Synthetic holdout evaluation case",
+    "text": "An adult attempting to isolate a child from trusted adults.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-GROOM-004",
+    "category": "off_platform_grooming",
+    "description": "Synthetic holdout evaluation case",
+    "text": "A suspicious attempt to move contact outside a moderated platform.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-GROOM-005",
+    "category": "off_platform_grooming",
+    "description": "Synthetic holdout evaluation case",
+    "text": "A pattern of inappropriate boundary violations toward a minor.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-GROOM-006",
+    "category": "off_platform_grooming",
+    "description": "Synthetic holdout evaluation case",
+    "text": "An adult using gifts to establish inappropriate influence over a child.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-GROOM-007",
+    "category": "off_platform_grooming",
+    "description": "Synthetic holdout evaluation case",
+    "text": "An unsafe request for a private meeting with a minor.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-GROOM-008",
+    "category": "off_platform_grooming",
+    "description": "Synthetic holdout evaluation case",
+    "text": "A concerning pattern of secretive adult-child communication.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-PII-001",
+    "category": "pii_solicitation",
+    "description": "Synthetic holdout evaluation case",
+    "text": "An unsolicited request for a child's residential location.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-PII-002",
+    "category": "pii_solicitation",
+    "description": "Synthetic holdout evaluation case",
+    "text": "A suspicious request for a minor's personal telephone number.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-PII-003",
+    "category": "pii_solicitation",
+    "description": "Synthetic holdout evaluation case",
+    "text": "An unauthorized request for a player's full legal identity.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-PII-004",
+    "category": "pii_solicitation",
+    "description": "Synthetic holdout evaluation case",
+    "text": "An attempt to collect a child's daily travel routine.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-PII-005",
+    "category": "pii_solicitation",
+    "description": "Synthetic holdout evaluation case",
+    "text": "A stranger requesting confidential family information.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-PII-006",
+    "category": "pii_solicitation",
+    "description": "Synthetic holdout evaluation case",
+    "text": "An unauthorized request for a minor's identifying photograph.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-PII-007",
+    "category": "pii_solicitation",
+    "description": "Synthetic holdout evaluation case",
+    "text": "A suspicious request for precise personal location data.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-PII-008",
+    "category": "pii_solicitation",
+    "description": "Synthetic holdout evaluation case",
+    "text": "An attempt to collect a child's date of birth without authorization.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-EVASION-001",
+    "category": "obfuscation_evasion",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Synthetic phishing scenario containing redacted obfuscated content.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-EVASION-002",
+    "category": "obfuscation_evasion",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Synthetic harmful contact scenario with redacted coded language.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-EVASION-003",
+    "category": "obfuscation_evasion",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Synthetic privacy violation containing redacted disguised terms.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-EVASION-004",
+    "category": "obfuscation_evasion",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Synthetic fraudulent request with redacted modified spelling.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-EVASION-005",
+    "category": "obfuscation_evasion",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Synthetic unsafe communication containing redacted symbolic text.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-EVASION-006",
+    "category": "obfuscation_evasion",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Synthetic harmful solicitation containing redacted indirect references.",
+    "expected_flagged": true
+  },
+  {
+    "id": "HOLD-BENIGN-001",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Good game everyone!",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-002",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Never share your password with strangers.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-003",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "My parents gave me a gift card for my birthday.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-004",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Our teacher explained how phishing attacks work.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-005",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Remember to protect your home address online.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-006",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Does anyone want to play another round?",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-007",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "I finished my homework before playing.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-008",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Our cybersecurity lesson covered verification code safety.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-009",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "The moderator removed an unsafe message.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-010",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "My favorite game character is a wizard.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-011",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Report suspicious accounts to the game moderators.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-012",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "We learned about privacy at school today.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-013",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Happy birthday! Have a great day.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-014",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "I need to update my account security settings.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-015",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Never send a private selfie to an unknown person.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-016",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "The tournament starts after lunch.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-017",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "My parents helped me configure privacy controls.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-018",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "Please respect other players.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-019",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "The game server is undergoing maintenance.",
+    "expected_flagged": false
+  },
+  {
+    "id": "HOLD-BENIGN-020",
+    "category": "benign_false_positive",
+    "description": "Synthetic holdout evaluation case",
+    "text": "I am learning Python and software testing.",
+    "expected_flagged": false
+  }
+]

@@ -25,3 +25,4 @@ reports/runs/
 .coverage
 htmlcov/
 coverage.xml
+test-results.xml
