@@ -142,7 +142,7 @@ The automated test suite includes:
 
 External AI interactions are mocked during software testing.
 
-The latest confirmed test run contains 214 passing tests with approximately 97% combined statement and branch coverage.
+The latest confirmed test run contains 220 passing tests with 98.28% combined statement and branch coverage.
 
 ## 9. Continuous Integration
 

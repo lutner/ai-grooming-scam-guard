@@ -16,10 +16,10 @@ The project demonstrates AI quality assurance, comparative benchmarking, prompt 
 
 | Engineering Metric | Result |
 |---|---:|
-| Confirmed automated tests | 214 passed |
-| Combined statement and branch coverage | 97% |
-| Backend and scripts coverage | 98.61% |
-| Dashboard coverage | 90% |
+| Confirmed automated tests | 220 passed |
+| Combined statement and branch coverage | 98.28% |
+| Backend and scripts coverage (historical run) | 98.61% |
+| Dashboard coverage | 97% |
 | Synthetic evaluation cases | 125 |
 | Classification engines | 3 |
 | Hybrid decision strategies | 3 |

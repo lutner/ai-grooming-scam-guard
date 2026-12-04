@@ -43,11 +43,13 @@ jobs:
 
       - name: Check Python syntax
         run: |
-          python -m compileall -q src scripts tests
+          python -m compileall -q src scripts tests dashboard.py
 
-      - name: Validate holdout dataset checksum
+      - name: Validate dataset and evidence checksums
         run: |
           sha256sum -c data/holdout/SHA256SUMS
+          sha256sum -c data/evaluation/SHA256SUMS
+          sha256sum -c reports/evidence/SHA256SUMS
 
       - name: Run automated software tests
         run: |

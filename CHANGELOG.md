@@ -30,8 +30,8 @@ All notable changes to AI Grooming & Scam Guard are documented in this file.
 
 ### Evaluation Results
 
-- 214 confirmed automated tests passed.
-- Approximately 97% combined statement and branch coverage.
+- 220 confirmed automated tests passed.
+- 98.28% combined statement and branch coverage.
 - 125 synthetic evaluation cases across three datasets.
 - Three evaluated AI prompt versions.
 - Final Prompt v1 recall: 40%.

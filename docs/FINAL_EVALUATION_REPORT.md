@@ -31,10 +31,10 @@ The software quality assurance framework demonstrated strong automated test cove
 
 | Metric | Result |
 |---|---:|
-| Automated tests passed | 214 |
-| Combined code coverage | Approximately 97% |
-| Backend coverage | 98.61% |
-| Dashboard coverage | 90% |
+| Automated tests passed | 220 |
+| Combined code coverage | 98.28% |
+| Backend coverage (historical run) | 98.61% |
+| Dashboard coverage | 97% |
 | Software coverage threshold | 95% |
 
 The latest confirmed combined software coverage exceeds the configured minimum threshold.
