@@ -1,6 +1,29 @@
 # Changelog
 
 All notable changes to AI Grooming & Scam Guard are documented in this file.
+## [0.4.1] - 2026-12-05
+
+### Fixed
+
+- Resolved GitHub Actions Python environment compatibility issue.
+- Pinned the CI runner to Ubuntu 24.04 to support Python 3.14.4.
+- Successfully verified GitHub-hosted continuous integration.
+
+### Improved
+
+- Added CI status and software quality badges to README.
+- Improved visibility of software verification and AI safety acceptance results.
+
+### Verification
+
+- Local automated tests: 220 passed.
+- Local combined statement and branch coverage: 98.28%.
+- GitHub Actions: PASS.
+- AI Safety Quality Gate: FAIL.
+- Production Deployment: NO-GO.
+
+No changes to classifier logic, datasets, prompts or historical benchmark evidence.
+
 ## [0.4.0] - 2026-12-04
 
 ### Added

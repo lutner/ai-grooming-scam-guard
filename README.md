@@ -1,5 +1,14 @@
 # AI Grooming & Scam Guard
 
+[![AI Safety Software QA](https://github.com/lutner/ai-grooming-scam-guard/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lutner/ai-grooming-scam-guard/actions/workflows/ci.yml)
+
+![Tests](https://img.shields.io/badge/tests-220%20passed-brightgreen)
+![Coverage](https://img.shields.io/badge/coverage-98.28%25-brightgreen)
+![Python](https://img.shields.io/badge/Python-3.14.4-blue)
+![AI Safety Gate](https://img.shields.io/badge/AI%20Safety%20Gate-FAIL-red)
+![Production](https://img.shields.io/badge/production-NO--GO-red)
+
+
 ### AI Safety · Trust & Safety · QA Automation · Responsible AI
 
 A local-first AI safety evaluation framework for investigating automated detection of online grooming, scams, phishing and unauthorized personal information solicitation in environments involving minors.
