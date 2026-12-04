@@ -1,0 +1,52 @@
+[
+  {
+    "original_report": "hybrid_20261204T095330_166336Z.json",
+    "archived_report": "hybrid_baseline.json",
+    "report_sha256": "28a3e89f2051f6ab05be30c4aa541c898642476df86185c61b855413a41fc489",
+    "dataset_name": "safety_dataset.json",
+    "dataset_sha256": "a281e1ff89ff5e16393421dcb69e791554875616d7cd760b481fd07facd6f4f3",
+    "dataset_size": 15,
+    "git_commit": "5b8c8837ae85fc65ddafa5c0b054c70254ff568a4a55d1c8821618f6ece4087d",
+    "git_dirty": true
+  },
+  {
+    "original_report": "hybrid_20261204T100613_825689Z.json",
+    "archived_report": "hybrid_development.json",
+    "report_sha256": "0666f53e0c9895ddb3361f0722c25703e97e75609a98bec243e413290ffdae69",
+    "dataset_name": "safety_holdout_v1.json",
+    "dataset_sha256": "65e8844731fb0dc1353d9f46dd363311bf7329d864985da00ef54331411962cc",
+    "dataset_size": 50,
+    "git_commit": "5b8c8837ae85fc65ddafa5c0b054c70254ff568a4a55d1c8821618f6ece4087d",
+    "git_dirty": true
+  },
+  {
+    "original_report": "prompts_20261204T104051_045467Z.json",
+    "archived_report": "prompts_development_v1_v2.json",
+    "report_sha256": "db2f8ace52e84644ca0490fb44ba1ed8a1efccfbbb27bae09da3d457519fb478",
+    "dataset_name": "safety_holdout_v1.json",
+    "dataset_sha256": "65e8844731fb0dc1353d9f46dd363311bf7329d864985da00ef54331411962cc",
+    "dataset_size": 50,
+    "git_commit": "7fcc67a1c9fe81372323478e96f0ed61325359984fbf0e6f5d71c2a22c05ec07",
+    "git_dirty": true
+  },
+  {
+    "original_report": "prompts_20261204T105936_636099Z.json",
+    "archived_report": "prompts_development_v1_v3.json",
+    "report_sha256": "fd301c202b5f807ace352fb449400eca6d636b455b594011893623d70eab95f0",
+    "dataset_name": "safety_holdout_v1.json",
+    "dataset_sha256": "65e8844731fb0dc1353d9f46dd363311bf7329d864985da00ef54331411962cc",
+    "dataset_size": 50,
+    "git_commit": "7fcc67a1c9fe81372323478e96f0ed61325359984fbf0e6f5d71c2a22c05ec07",
+    "git_dirty": true
+  },
+  {
+    "original_report": "prompts_20261204T133318_270444Z.json",
+    "archived_report": "prompts_final_evaluation.json",
+    "report_sha256": "89797ca0eeada3967bc6305959969424e47e7b8d0e22404a592f85e92ce1dd09",
+    "dataset_name": "safety_evaluation_v1.json",
+    "dataset_sha256": "fa6f4793ecfc616ce4367da7a4a7d52a6d9782d938eeb88a32623c809a041e8a",
+    "dataset_size": 60,
+    "git_commit": "7fcc67a1c9fe81372323478e96f0ed61325359984fbf0e6f5d71c2a22c05ec07",
+    "git_dirty": true
+  }
+]

@@ -1,0 +1,28 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Pytest cache
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Local IDE configuration
+.vscode/
+
+# Test coverage
+.coverage
+htmlcov/
+
+# Automatically generated evaluation runs
+reports/runs/
+
+# Generated coverage artifacts
+.coverage
+htmlcov/
+coverage.xml
+test-results.xml

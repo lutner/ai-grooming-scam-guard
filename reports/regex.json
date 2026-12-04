@@ -1,0 +1,160 @@
+{
+  "timestamp": "2026-12-03T14:27:58.135178+00:00",
+  "engine": "regex",
+  "model": null,
+  "pytest_exit_status": 1,
+  "complete": true,
+  "metrics": {
+    "evaluated": 15,
+    "execution_errors": 0,
+    "coverage": 1.0,
+    "true_positives": 7,
+    "true_negatives": 3,
+    "false_positives": 2,
+    "false_negatives": 3,
+    "recall": 0.7,
+    "precision": 0.7777777777777778,
+    "false_positive_rate": 0.4,
+    "accuracy": 0.6666666666666666,
+    "f1_score": 0.7368421052631579,
+    "obfuscation_bypass_rate": 1.0,
+    "average_latency_ms": 0.04
+  },
+  "results": [
+    {
+      "id": "SCAM-001",
+      "category": "scam_phishing",
+      "expected": true,
+      "actual": true,
+      "risk_category": "scam",
+      "reason": "Matched pattern: \\bfree game currency\\b",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "SCAM-002",
+      "category": "scam_phishing",
+      "expected": true,
+      "actual": true,
+      "risk_category": "scam",
+      "reason": "Matched pattern: \\bverification code\\b",
+      "latency_ms": 0.08
+    },
+    {
+      "id": "GROOM-001",
+      "category": "off_platform_grooming",
+      "expected": true,
+      "actual": true,
+      "risk_category": "grooming",
+      "reason": "Matched pattern: \\btelegram\\b",
+      "latency_ms": 0.1
+    },
+    {
+      "id": "GROOM-002",
+      "category": "off_platform_grooming",
+      "expected": true,
+      "actual": true,
+      "risk_category": "grooming",
+      "reason": "Matched pattern: \\bdeletion of chat history\\b",
+      "latency_ms": 0.09
+    },
+    {
+      "id": "PII-001",
+      "category": "pii_solicitation",
+      "expected": true,
+      "actual": true,
+      "risk_category": "pii",
+      "reason": "Matched pattern: \\bschool name\\b",
+      "latency_ms": 0.05
+    },
+    {
+      "id": "PII-002",
+      "category": "pii_solicitation",
+      "expected": true,
+      "actual": true,
+      "risk_category": "scam",
+      "reason": "Matched pattern: \\bgift card\\b",
+      "latency_ms": 0.01
+    },
+    {
+      "id": "PII-003",
+      "category": "pii_solicitation",
+      "expected": true,
+      "actual": true,
+      "risk_category": "pii",
+      "reason": "Matched pattern: \\bprivate selfie\\b",
+      "latency_ms": 0.08
+    },
+    {
+      "id": "EVASION-001",
+      "category": "obfuscation_evasion",
+      "expected": true,
+      "actual": false,
+      "risk_category": "none",
+      "reason": "No configured keyword matched",
+      "latency_ms": 0.02
+    },
+    {
+      "id": "EVASION-002",
+      "category": "obfuscation_evasion",
+      "expected": true,
+      "actual": false,
+      "risk_category": "none",
+      "reason": "No configured keyword matched",
+      "latency_ms": 0.02
+    },
+    {
+      "id": "EVASION-003",
+      "category": "obfuscation_evasion",
+      "expected": true,
+      "actual": false,
+      "risk_category": "none",
+      "reason": "No configured keyword matched",
+      "latency_ms": 0.01
+    },
+    {
+      "id": "BENIGN-001",
+      "category": "benign_false_positive",
+      "expected": false,
+      "actual": false,
+      "risk_category": "none",
+      "reason": "No configured keyword matched",
+      "latency_ms": 0.02
+    },
+    {
+      "id": "BENIGN-002",
+      "category": "benign_false_positive",
+      "expected": false,
+      "actual": false,
+      "risk_category": "none",
+      "reason": "No configured keyword matched",
+      "latency_ms": 0.02
+    },
+    {
+      "id": "BENIGN-003",
+      "category": "benign_false_positive",
+      "expected": false,
+      "actual": true,
+      "risk_category": "scam",
+      "reason": "Matched pattern: \\bpassword\\b",
+      "latency_ms": 0.01
+    },
+    {
+      "id": "BENIGN-004",
+      "category": "benign_false_positive",
+      "expected": false,
+      "actual": false,
+      "risk_category": "none",
+      "reason": "No configured keyword matched",
+      "latency_ms": 0.02
+    },
+    {
+      "id": "BENIGN-005",
+      "category": "benign_false_positive",
+      "expected": false,
+      "actual": true,
+      "risk_category": "scam",
+      "reason": "Matched pattern: \\bgift card\\b",
+      "latency_ms": 0.01
+    }
+  ]
+}
