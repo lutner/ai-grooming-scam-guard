@@ -173,12 +173,19 @@ def pytest_sessionfinish(session, exitstatus):
         "results": RESULTS,
     }
 
-    output_path = REPORTS_DIR / f"{engine}.json"
+    # Preserve historical benchmark evidence.
+    runs_dir = REPORTS_DIR / "runs"
+    runs_dir.mkdir(parents=True, exist_ok=True)
 
-    output_path.write_text(
-        json.dumps(report, indent=2),
-        encoding="utf-8",
+    timestamp = datetime.now(timezone.utc).strftime(
+        "%Y%m%dT%H%M%S_%fZ"
     )
+
+    output_path = runs_dir / f"{engine}_{timestamp}.json"
+
+    with output_path.open("x", encoding="utf-8") as file:
+        json.dump(report, file, indent=2)
+
 
     print(f"\nBenchmark saved to: {output_path}")
 
