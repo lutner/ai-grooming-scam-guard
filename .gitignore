@@ -20,3 +20,8 @@ htmlcov/
 
 # Automatically generated evaluation runs
 reports/runs/
+
+# Generated coverage artifacts
+.coverage
+htmlcov/
+coverage.xml

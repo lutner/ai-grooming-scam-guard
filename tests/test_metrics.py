@@ -2,6 +2,7 @@
 """Independent unit tests for evaluation metrics."""
 
 import pytest
+pytestmark = pytest.mark.unit
 
 from src.metrics import (
     calculate_metrics,
