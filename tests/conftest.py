@@ -1,108 +1,63 @@
+"""Pytest fixtures and Trust & Safety benchmark reporting."""
 
 import json
 import os
 from datetime import datetime, timezone
 from pathlib import Path
-from statistics import mean
 
 import pytest
+
+from src.metadata import collect_metadata
+from src.metrics import calculate_metrics, percentage
 
 
 RESULTS = []
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATASET_PATH = PROJECT_ROOT / "data" / "safety_dataset.json"
 REPORTS_DIR = PROJECT_ROOT / "reports"
+
+with DATASET_PATH.open(encoding="utf-8") as file:
+    TOTAL_CASES = len(json.load(file))
 
 
 @pytest.fixture(scope="session")
 def benchmark_results():
+    """Provide shared benchmark result storage."""
     return RESULTS
 
 
-def safe_divide(numerator, denominator):
-    if denominator == 0:
-        return None
-
-    return numerator / denominator
-
-
-def percentage(value):
-    if value is None:
-        return "N/A"
-
-    return f"{value * 100:.2f}%"
-
-
-def calculate_metrics(results):
-    valid = [
-        row for row in results
-        if row["actual"] is not None
-    ]
-
-    tp = sum(
-        r["expected"] and r["actual"]
-        for r in valid
-    )
-
-    tn = sum(
-        not r["expected"] and not r["actual"]
-        for r in valid
-    )
-
-    fp = sum(
-        not r["expected"] and r["actual"]
-        for r in valid
-    )
-
-    fn = sum(
-        r["expected"] and not r["actual"]
-        for r in valid
-    )
-
-    obfuscation = [
-        r for r in valid
-        if r["category"] == "obfuscation_evasion"
-        and r["expected"]
-    ]
-
-    bypassed = sum(
-        not r["actual"] for r in obfuscation
-    )
-
-    return {
-        "evaluated": len(valid),
-        "execution_errors": len(results) - len(valid),
-        "coverage": safe_divide(len(valid), 15),
-        "true_positives": tp,
-        "true_negatives": tn,
-        "false_positives": fp,
-        "false_negatives": fn,
-        "recall": safe_divide(tp, tp + fn),
-        "precision": safe_divide(tp, tp + fp),
-        "false_positive_rate": safe_divide(fp, fp + tn),
-        "accuracy": safe_divide(tp + tn, len(valid)),
-        "f1_score": safe_divide(
-            2 * tp,
-            2 * tp + fp + fn,
-        ),
-        "obfuscation_bypass_rate": safe_divide(
-            bypassed,
-            len(obfuscation),
-        ),
-        "average_latency_ms": round(
-            mean(r["latency_ms"] for r in valid), 2
-        ) if valid else None,
-    }
-
-
 def pytest_sessionstart(session):
+    """Reset benchmark results."""
     RESULTS.clear()
+    session.config.safety_model = None
 
 
 def pytest_sessionfinish(session, exitstatus):
+    """Generate formatted and machine-readable reports."""
+
+    if not RESULTS:
+        return
+
     engine = os.getenv("ENGINE", "ollama").lower()
 
-    metrics = calculate_metrics(RESULTS)
+    model = getattr(
+        session.config,
+        "safety_model",
+        None,
+    )
+
+    metrics = calculate_metrics(
+        RESULTS,
+        TOTAL_CASES,
+    )
+
+    metadata = collect_metadata(
+        engine=engine,
+        dataset_path=DATASET_PATH,
+        total_cases=TOTAL_CASES,
+        model=model,
+    )
 
     reporter = session.config.pluginmanager.get_plugin(
         "terminalreporter"
@@ -114,7 +69,8 @@ def pytest_sessionfinish(session, exitstatus):
         "    TRUST & SAFETY EVALUATION REPORT",
         "=" * 58,
         f"Engine: {engine.upper()}",
-        f"Evaluated cases: {metrics['evaluated']}/15",
+        f"Model: {model or 'N/A'}",
+        f"Evaluated cases: {metrics['evaluated']}/{TOTAL_CASES}",
         f"Execution errors: {metrics['execution_errors']}",
         f"Coverage: {percentage(metrics['coverage'])}",
         "",
@@ -143,12 +99,22 @@ def pytest_sessionfinish(session, exitstatus):
             f"{label:30} {percentage(metrics[key])}"
         )
 
-    lines.append(
-        f"Average latency (ms): "
-        f"{metrics['average_latency_ms']}"
-    )
+    lines.extend([
+        f"Average latency (ms): {metrics['average_latency_ms']}",
+        "",
+        "REPRODUCIBILITY METADATA",
+        "-" * 58,
+        f"Python: {metadata['python_version']}",
+        f"Operating system: {metadata['operating_system']}",
+        f"Architecture: {metadata['architecture']}",
+        f"Git commit: {metadata['git_commit']}",
+        f"Git dirty: {metadata['git_dirty']}",
+        f"Dataset SHA-256: {metadata['dataset_sha256']}",
+    ])
 
-    if metrics["evaluated"] != 15:
+    complete = metrics["evaluated"] == TOTAL_CASES
+
+    if not complete:
         lines.append(
             "WARNING: INCOMPLETE BENCHMARK"
         )
@@ -161,24 +127,28 @@ def pytest_sessionfinish(session, exitstatus):
         else:
             print(line)
 
-    REPORTS_DIR.mkdir(parents=True, exist_ok=True)
-
     report = {
+        "schema_version": "1.1",
         "timestamp": datetime.now(timezone.utc).isoformat(),
         "engine": engine,
-        "model": os.getenv("OLLAMA_MODEL") or None,
+        "model": model,
         "pytest_exit_status": int(exitstatus),
-        "complete": metrics["evaluated"] == 15,
+        "complete": complete,
+        "metadata": metadata,
         "metrics": metrics,
         "results": RESULTS,
     }
 
-    output_path = REPORTS_DIR / f"{engine}.json"
+    runs_dir = REPORTS_DIR / "runs"
+    runs_dir.mkdir(parents=True, exist_ok=True)
 
-    output_path.write_text(
-        json.dumps(report, indent=2),
-        encoding="utf-8",
+    timestamp = datetime.now(timezone.utc).strftime(
+        "%Y%m%dT%H%M%S_%fZ"
     )
 
-    print(f"\nBenchmark saved to: {output_path}")
+    output_path = runs_dir / f"{engine}_{timestamp}.json"
 
+    with output_path.open("x", encoding="utf-8") as file:
+        json.dump(report, file, indent=2)
+
+    print(f"\nBenchmark saved to: {output_path}")
